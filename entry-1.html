@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Git &amp; GitHub Teaching Block</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="entry-1.html">Git &amp; GitHub Block</a>
+  </nav>
+
+  <header>
+    <h1>Git &amp; GitHub Teaching Block</h1>
+    <p>Module Reflection</p>
+  </header>
+
+  <main>
+    <h2>What I Learned During the Teaching Block</h2>
+    <p>During this block, I learned how teams collaborate safely using Git and GitHub workflows:</p>
+    <ul>
+      <li>Creating feature branches from <code>develop</code> and protecting <code>main</code> with pull request reviews.</li>
+      <li>Intentionally triggering and resolving merge conflicts when two teammates edit the same line.</li>
+      <li>Using <code>git rebase</code> and <code>git push --force-with-lease</code> to maintain a clean, linear commit history.</li>
+      <li>Deploying static HTML and CSS websites using GitHub Pages.</li>
+    </ul>
+
+    <h2>What I Liked During the Teaching Block</h2>
+    <p>I really liked practicing real team workflows with Pull Requests and peer code reviews. Seeing how branch protection prevents accidental changes to <code>main</code> made version control much clearer in practice.</p>
+
+    <h2>What I Did Not Like During the Teaching Block</h2>
+    <p>Understanding the difference between merging, squashing, and rebasing was initially confusing because rewriting commit history felt counterintuitive compared to standard commits.</p>
+
+    <h2>Problems I Had During the Teaching Block</h2>
+    <p>While resolving merge conflicts on line 5 of <code>Main.java</code>, I had to be careful to remove all conflict markers (<code>&lt;&lt;&lt;&lt;&lt;&lt;&lt;</code>, <code>=======</code>, <code>&gt;&gt;&gt;&gt;&gt;&gt;&gt;</code>) while keeping both teammates' comments intact. Additionally, after rebasing my branch, a normal push was rejected until I used <code>git push --force-with-lease</code>.</p>
+
+    <h2>What I Would Improve or Change</h2>
+    <p>I would draw a visual diagram of branch histories before starting rebase exercises, as seeing how commits move onto a new base makes the commands much easier to follow.</p>
+  </main>
+</body>
+</html>
