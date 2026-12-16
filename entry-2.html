@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diary Entry 2 - Teaching Block 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="entry-1.html">Git &amp; GitHub Block</a>
+        <a href="entry-2.html">Service Layer &amp; Java Streams Block</a>
+    </nav>
+
+    <header>
+        <h1>Teaching Block 2</h1>
+        <p>Service Layer, Java Streams &amp; Collaborative Git Workflows</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>What I Learned During Teaching Block 2</h2>
+            <p>
+                During this teaching block, I learned how to structure backend applications cleanly by separating
+                business logic into a dedicated <strong>Service Layer</strong> instead of placing everything inside
+                controllers or handlers. I also practiced processing collections declaratively using <strong>Java
+                    Streams</strong> (<code>filter</code>, <code>map</code>, <code>collect</code>) and working with
+                database persistence concepts alongside REST API endpoints and multi-branch GitLab merge request
+                workflows.
+            </p>
+        </section>
+
+        <section>
+            <h2>What I Liked During Teaching Block 2</h2>
+            <p>
+                I really liked how readable and concise Java Streams make data transformation compared to nested
+                <code>for</code> loops. Seeing how a well-organized Service Layer makes unit testing and endpoint
+                handling much cleaner—and watching automated CI/CD tests pass on GitLab merge requests—made the
+                development workflow feel like real-world software engineering.
+            </p>
+        </section>
+
+        <section>
+            <h2>What I Did Not Like During Teaching Block 2</h2>
+            <p>
+                I did not like debugging long chained Stream pipelines when an intermediate operation returned
+                unexpected data, because inspecting values mid-stream is less straightforward than stepping through a
+                traditional loop. I also found resolving merge conflicts in shared files like <code>Main.java</code> and
+                <code>EndpointTest.java</code> repetitive when multiple team members updated the same lines
+                simultaneously.
+            </p>
+        </section>
+
+        <section>
+            <h2>Problems I Faced During Teaching Block 2</h2>
+            <ul>
+                <li>Encountered <code>404 Not Found</code> and <code>BindException: Address already in use</code> errors
+                    while testing local HTTP endpoints before properly registering context routes and stopping
+                    background server instances.</li>
+                <li>Faced authentication and PowerShell wildcard compilation issues when cloning over HTTPS with
+                    personal access tokens and running <code>javac</code> from nested subdirectories.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>What I Would Improve or Change</h2>
+            <p>
+                In the next block, I would spend more time writing small, isolated test cases for Service Layer methods
+                before integrating them with HTTP handlers, and I would pull changes from <code>master</code> more
+                frequently to avoid merge conflicts.
+            </p>
+        </section>
+    </main>
+</body>
+
+</html>
